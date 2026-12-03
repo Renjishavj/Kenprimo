@@ -11,7 +11,8 @@ import Footer from "./components/Footer";
 import React from "react";
 import MarketingMotion from "./components/MarketingMotion";
 import Awards from "./components/Awards";
-
+import FloatingContacts from "./components/FloatingContacts";
+import OfflineChat from "./components/OfflineChat";
 export default function App() {
   return (
     <>
@@ -29,6 +30,10 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+
+       <FloatingContacts />
+
+        <OfflineChat />
     </>
   );
 }
