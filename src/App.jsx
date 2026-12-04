@@ -13,11 +13,14 @@ import MarketingMotion from "./components/MarketingMotion";
 import Awards from "./components/Awards";
 import FloatingContacts from "./components/FloatingContacts";
 import OfflineChat from "./components/OfflineChat";
+
 export default function App() {
   return (
     <>
+    
       <Header />
       <main>
+       
         <Hero />
         {/* <TrustStrip /> */}
         <Intro />
